@@ -1,0 +1,5 @@
+streamlit
+oviepy
+pillow
+arabic-reshaper
+python-bidi
